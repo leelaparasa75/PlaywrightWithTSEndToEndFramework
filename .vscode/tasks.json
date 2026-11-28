@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run test-dev-visualtest",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"test-dev-visualtest"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

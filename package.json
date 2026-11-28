@@ -1,0 +1,27 @@
+{
+  "name": "playwrightwithtsendtoendframework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test-dev": "cross-env ENV_NAME=dev npx playwright test --headed --project=chromium",
+    "test-demo": "cross-env ENV_NAME=demo npx playwright test --headed --project=chromium",
+    "test-dev-ui": "cross-env ENV_NAME=dev npx playwright test --headed --project=chromium --ui",
+    "test-dev-tag-ui":"cross-env ENV_NAME=dev npx playwright test --headed --project=chromium --ui --grep=\"@Regression|@smoke\"",
+    "test-dev-visualtest":"cross-env ENV_NAME=dev npx playwright test --headed --project=chromium --grep=@VISUALTESTING",
+    "test-dev-rerunlastfailed":"cross-env ENV_NAME=dev npx playwright test --headed --project=chromium --last-failed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10"
+  }
+}
